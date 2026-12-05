@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#17130f">
+  <meta name="description" content="Peça hambúrgueres, combos, batata recheada, espetinhos e bebidas na Delícia Mineira.">
+  <title>Delícia Mineira | Peça pelo WhatsApp</title>
+  <link rel="icon" href="assets/logo-delicia-mineira.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#" aria-label="Delícia Mineira - início"><img src="assets/logo-delicia-mineira.png" alt="Logo Delícia Mineira"><span><b>DELÍCIA MINEIRA</b><small>HAMBURGUERIA E RESTAURANTE</small></span></a>
+  <nav><a href="#cardapio">Cardápio</a><a href="#sobre">Sobre</a><button class="admin-link" id="openAdmin">Área administrativa</button></nav>
+  <button class="cart-top" id="cartTop">Sacola <span id="cartCount">0</span></button>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy"><span class="eyebrow">SABOR QUE DÁ VONTADE DE REPETIR</span><h1>Seu próximo lanche favorito está <em>aqui.</em></h1><p>Hambúrgueres caprichados, combos e muito sabor. Escolha seus favoritos e peça direto pelo WhatsApp.</p><a class="primary-btn" href="#cardapio">Ver cardápio <span>→</span></a><div class="hero-tags"><span>● Feito com carinho</span><span>● Pedido fácil</span></div></div>
+    <div class="hero-art"><div class="hero-glow"></div><img src="fotos/01.jpeg" alt="Produto em destaque" onerror="this.style.display='none'"><div class="hero-sticker">É BOM<br><b>DEMAIS!</b></div></div>
+  </section>
+  <section class="quick-info"><div><strong>🍔</strong><span><b>Cardápio variado</b><small>Opções para todos os gostos</small></span></div><div><strong>🛍️</strong><span><b>Monte sua sacola</b><small>Confira antes de enviar</small></span></div><div><strong>💬</strong><span><b>Peça pelo WhatsApp</b><small>Atendimento direto</small></span></div></section>
+  <section id="cardapio" class="menu-section">
+    <div class="section-head"><div><span class="eyebrow">ESCOLHA O SEU</span><h2>Nosso cardápio</h2><p>Seu pedido começa por aqui.</p></div><label class="search"><span>⌕</span><input id="searchInput" placeholder="Buscar no cardápio..." aria-label="Buscar produtos"></label></div>
+    <div class="category-tabs" id="categoryTabs"></div>
+    <div class="products-grid" id="productsGrid"></div>
+    <p class="empty-state" id="emptyState" hidden>Nenhum produto encontrado nessa busca.</p>
+  </section>
+  <section id="sobre" class="about"><div class="about-mark"><img src="assets/logo-delicia-mineira.png" alt=""></div><div><span class="eyebrow">DELÍCIA MINEIRA</span><h2>Um sabor especial em cada pedido.</h2><p>Escolha seus produtos, confira sua sacola e envie o pedido diretamente para nosso WhatsApp. Simples, prático e sem complicação.</p></div></section>
+</main>
+<footer><img src="assets/logo-delicia-mineira.png" alt=""><span>© <span id="year"></span> Delícia Mineira. Todos os direitos reservados.</span><a href="#cardapio">Voltar ao cardápio ↑</a></footer>
+
+<div class="cart-drawer" id="cartDrawer" aria-hidden="true"><div class="drawer-backdrop" id="closeCartBackdrop"></div><aside class="drawer-panel"><div class="drawer-head"><div><span class="eyebrow">SEU PEDIDO</span><h2>Minha sacola</h2></div><button class="icon-btn" id="closeCart" aria-label="Fechar">×</button></div><div id="cartItems" class="cart-items"></div><div class="cart-bottom"><label class="field-label">Observações do pedido<textarea id="cartNotes" placeholder="Ex.: sem cebola, molho à parte..."></textarea></label><div class="total-line"><span>Subtotal</span><b id="cartSubtotal">R$ 0,00</b></div><small class="delivery-note">A taxa de entrega será confirmada pelo atendimento no WhatsApp.</small><button class="primary-btn full" id="checkoutBtn">Continuar para finalizar <span>→</span></button></div></aside></div>
+
+<div class="modal" id="checkoutModal"><div class="modal-card checkout-card"><button class="icon-btn modal-x" data-close="checkoutModal">×</button><span class="eyebrow">SÓ MAIS UM PASSO</span><h2>Dados para entrega</h2><p class="muted">Preencha seus dados para enviarmos o pedido corretamente.</p>
+<form id="checkoutForm">
+<div class="form-grid"><label>Nome completo *<input name="name" required autocomplete="name"></label><label>Telefone *<input name="phone" required type="tel" autocomplete="tel" placeholder="(22) 99999-9999"></label><label class="wide">Endereço / Rua *<input name="street" required autocomplete="street-address"></label><label>Bairro *<input name="neighborhood" required></label><label>Número *<input name="number" required></label><label class="wide">Complemento e referência<input name="reference" placeholder="Casa, apartamento, ponto de referência..."></label><label class="wide">Forma de pagamento *<select name="payment" id="payment" required><option value="">Selecione</option><option>Pix</option><option>Dinheiro</option><option>Cartão de crédito</option><option>Cartão de débito</option></select></label><div class="wide change-box" id="changeBox" hidden><label>Precisa de troco? <select name="change"><option value="Não">Não</option><option value="Sim">Sim</option></select></label><label>Troco para quanto? <input name="changeFor" placeholder="Ex.: R$ 50,00"></label></div></div>
+<div class="checkout-summary"><span>Subtotal dos produtos</span><b id="checkoutSubtotal">R$ 0,00</b><small>Entrega a combinar diretamente pelo WhatsApp.</small></div><button class="primary-btn full" type="submit">Enviar pedido pelo WhatsApp <span>↗</span></button></form></div></div>
+
+<div class="modal" id="adminModal"><div class="modal-card admin-card"><button class="icon-btn modal-x" data-close="adminModal">×</button><span class="eyebrow">ACESSO RESTRITO</span><h2>Administração</h2><div id="adminLogin"><p class="muted">Digite a senha administrativa.</p><label>Senha<input id="adminPassword" type="password" placeholder="Senha"></label><button class="primary-btn full" id="loginAdmin">Entrar</button><small class="admin-hint">Senha inicial: 1234. Altere no arquivo app.js antes de publicar.</small></div><div id="adminPanel" hidden><div class="admin-toolbar"><b>Gerenciar cardápio</b><button class="small-btn" id="exportProducts">Exportar catálogo</button></div><p class="admin-hint">As alterações ficam salvas neste navegador. Para publicar alterações para todos os clientes, atualize o arquivo products.json no site.</p><div id="adminProducts"></div>
+<div class="admin-edit-box"><b id="adminFormTitle">Adicionar produto</b>
+<form id="adminProductForm" class="form-grid">
+<input type="hidden" name="id">
+<label>Nome *<input name="name" required></label><label>Categoria *<input name="category" required></label>
+<label class="wide">Descrição<input name="description"></label><label>Preço (R$) *<input name="price" type="number" min="0" step=".01" required></label>
+<label>Imagem (caminho)<input name="image" placeholder="fotos/01.jpeg"></label>
+<label class="wide">Ou envie uma foto do celular<input name="photoFile" type="file" accept="image/*"></label>
+<div class="wide" style="display:flex;gap:8px"><button class="primary-btn" type="submit">Salvar produto</button><button class="outline-btn" type="button" id="cancelEdit">Limpar</button></div>
+</form></div>
+<button class="outline-btn full" id="adminLogout">Sair da administração</button></div></div></div>
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js"></script>
+</body></html>

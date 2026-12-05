@@ -1,0 +1,272 @@
+[
+  {
+    "id": 1,
+    "name": "X - Simples",
+    "category": "Hambúrgueres",
+    "description": "Pão, bife, presunto, queijo e salada",
+    "price": 17.0,
+    "image": "fotos/01.jpeg",
+    "active": true
+  },
+  {
+    "id": 2,
+    "name": "X - Salada",
+    "category": "Hambúrgueres",
+    "description": "Pão, bife, presunto, queijo, alface e tomate",
+    "price": 17.0,
+    "image": "fotos/02.jpeg",
+    "active": true
+  },
+  {
+    "id": 3,
+    "name": "X - Especial",
+    "category": "Hambúrgueres",
+    "description": "Pão, bife, presunto, queijo, alface, tomate e batata palha",
+    "price": 20.0,
+    "image": "fotos/03.jpeg",
+    "active": true
+  },
+  {
+    "id": 4,
+    "name": "X - Egg",
+    "category": "Hambúrgueres",
+    "description": "Pão, bife, presunto, queijo, ovo, alface, batata e tomate",
+    "price": 21.0,
+    "image": "fotos/04.jpeg",
+    "active": true
+  },
+  {
+    "id": 5,
+    "name": "X - Bacon",
+    "category": "Hambúrgueres",
+    "description": "Pão, bife, presunto, queijo, alface, tomate, bacon e batata palha",
+    "price": 23.0,
+    "image": "fotos/05.jpeg",
+    "active": true
+  },
+  {
+    "id": 6,
+    "name": "X - Calabresa",
+    "category": "Hambúrgueres",
+    "description": "Pão, bife, presunto, queijo, alface, tomate, calabresa e batata palha",
+    "price": 23.0,
+    "image": "fotos/06.jpeg",
+    "active": true
+  },
+  {
+    "id": 7,
+    "name": "X - Tudo",
+    "category": "Hambúrgueres",
+    "description": "Pão, bife, presunto, queijo, alface, tomate, bacon, ovo, milho e batata",
+    "price": 26.0,
+    "image": "fotos/07.jpeg",
+    "active": true
+  },
+  {
+    "id": 8,
+    "name": "X - Mineiro",
+    "category": "Hambúrgueres",
+    "description": "Pão, 2 bifes, presunto, queijo, bacon, 2 ovos, alface, tomate, milho e batata palha",
+    "price": 31.0,
+    "image": "fotos/08.jpeg",
+    "active": true
+  },
+  {
+    "id": 9,
+    "name": "X - Mineirão",
+    "category": "Hambúrgueres",
+    "description": "Pão, 3 bifes, presunto, queijo, cheddar, catupiry, bacon, 3 ovos, milho e batata palha",
+    "price": 37.0,
+    "image": "fotos/09.jpeg",
+    "active": true
+  },
+  {
+    "id": 10,
+    "name": "Combo Família",
+    "category": "Combos",
+    "description": "4 X-Calabresa ou 4 X-Bacon + batata frita + Coca-Cola 1,5 L",
+    "price": 99.9,
+    "image": "fotos/10.jpeg",
+    "active": true
+  },
+  {
+    "id": 11,
+    "name": "Combo Solo",
+    "category": "Combos",
+    "description": "1 X-Tudo + 1 Guaraná + 1 batata frita",
+    "price": 35.9,
+    "image": "fotos/11.jpeg",
+    "active": true
+  },
+  {
+    "id": 12,
+    "name": "Combo Love",
+    "category": "Combos",
+    "description": "2 X-Tudo + 2 batatas fritas + 1 Coca-Cola 1,5 L",
+    "price": 67.9,
+    "image": "fotos/12.jpeg",
+    "active": true
+  },
+  {
+    "id": 13,
+    "name": "Batata Recheada",
+    "category": "Batata recheada",
+    "description": "500 g de batata, queijo, catupiry, cheddar, bacon, calabresa e frango desfiado",
+    "price": 29.9,
+    "image": "fotos/13.jpeg",
+    "active": true
+  },
+  {
+    "id": 14,
+    "name": "Cachorro-quente simples",
+    "category": "Cachorro-quente",
+    "description": "Pão, salsicha, batata palha, milho, ervilha, passas, queijo ralado e ovo de codorna",
+    "price": 13.0,
+    "image": "fotos/14.jpeg",
+    "active": true
+  },
+  {
+    "id": 15,
+    "name": "Cachorro-quente duplo",
+    "category": "Cachorro-quente",
+    "description": "Pão, 2 salsichas, batata palha, milho, ervilha, passas, queijo ralado e ovo de codorna",
+    "price": 15.0,
+    "image": "fotos/15.jpeg",
+    "active": true
+  },
+  {
+    "id": 16,
+    "name": "Espetinho de Alcatra",
+    "category": "Espetinhos",
+    "description": "Espetinho de alcatra",
+    "price": 15.0,
+    "image": "fotos/16.jpeg",
+    "active": true
+  },
+  {
+    "id": 17,
+    "name": "Espetinho de Frango",
+    "category": "Espetinhos",
+    "description": "Espetinho de frango",
+    "price": 13.0,
+    "image": "fotos/17.jpeg",
+    "active": true
+  },
+  {
+    "id": 18,
+    "name": "Espetinho de Salsichão",
+    "category": "Espetinhos",
+    "description": "Espetinho de salsichão",
+    "price": 10.0,
+    "image": "fotos/18.jpeg",
+    "active": true
+  },
+  {
+    "id": 19,
+    "name": "Água com gás",
+    "category": "Bebidas",
+    "description": "Água mineral com gás",
+    "price": 4.0,
+    "image": "fotos/19.jpeg",
+    "active": true
+  },
+  {
+    "id": 20,
+    "name": "Água sem gás",
+    "category": "Bebidas",
+    "description": "Água mineral sem gás",
+    "price": 3.0,
+    "image": "fotos/20.jpeg",
+    "active": true
+  },
+  {
+    "id": 21,
+    "name": "Coca-Cola lata",
+    "category": "Bebidas",
+    "description": "Lata",
+    "price": 7.0,
+    "image": "fotos/21.jpeg",
+    "active": true
+  },
+  {
+    "id": 22,
+    "name": "Guaraná lata",
+    "category": "Bebidas",
+    "description": "Lata",
+    "price": 7.0,
+    "image": "fotos/22.jpeg",
+    "active": true
+  },
+  {
+    "id": 23,
+    "name": "Fanta lata",
+    "category": "Bebidas",
+    "description": "Lata",
+    "price": 7.0,
+    "image": "fotos/23.jpeg",
+    "active": true
+  },
+  {
+    "id": 24,
+    "name": "Del Valle 290 ml",
+    "category": "Bebidas",
+    "description": "Embalagem de 290 ml",
+    "price": 7.0,
+    "image": "fotos/24.jpeg",
+    "active": true
+  },
+  {
+    "id": 25,
+    "name": "Del Valle 1,5 L",
+    "category": "Bebidas",
+    "description": "Embalagem de 1,5 litro",
+    "price": 11.0,
+    "image": "fotos/25.jpeg",
+    "active": true
+  },
+  {
+    "id": 26,
+    "name": "Refrigerante 1,5 L",
+    "category": "Bebidas",
+    "description": "Embalagem de 1,5 litro",
+    "price": 12.0,
+    "image": "fotos/26.jpeg",
+    "active": true
+  },
+  {
+    "id": 27,
+    "name": "Guaraná 1,5 L",
+    "category": "Bebidas",
+    "description": "Embalagem de 1,5 litro",
+    "price": 11.0,
+    "image": "fotos/27.jpeg",
+    "active": true
+  },
+  {
+    "id": 28,
+    "name": "Fanta 1,5 L",
+    "category": "Bebidas",
+    "description": "Embalagem de 1,5 litro",
+    "price": 11.0,
+    "image": "fotos/28.jpeg",
+    "active": true
+  },
+  {
+    "id": 29,
+    "name": "H2OH",
+    "category": "Bebidas",
+    "description": "",
+    "price": 8.5,
+    "image": "fotos/29.jpeg",
+    "active": true
+  },
+  {
+    "id": 30,
+    "name": "Limonade",
+    "category": "Bebidas",
+    "description": "",
+    "price": 8.5,
+    "image": "fotos/30.jpeg",
+    "active": true
+  }
+]
